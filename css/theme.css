@@ -1,0 +1,40 @@
+:root {
+  --bs-primary: #1e3a8a;
+  --bs-success: #22c55e;
+  --bs-danger: #ef4444;
+  --bs-warning: #facc15;
+  --bs-dark: #111827;
+  --bs-light: #f8f9fa;
+}
+
+body {
+  background-color: #f5f7fb;
+}
+
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+
+.btn-primary:hover {
+  background-color: #162d6b;
+  border-color: #162d6b;
+}
+
+.bg-primary {
+  background-color: var(--bs-primary) !important;
+}
+
+.text-primary {
+  color: var(--bs-primary) !important;
+}
+
+.btn-success {
+  background-color: var(--bs-success);
+  border-color: var(--bs-success);
+}
+
+.btn-success:hover {
+  background-color: #1da84d;
+  border-color: #1da84d;
+}
